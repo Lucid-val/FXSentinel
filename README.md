@@ -37,5 +37,5 @@ Built with FastAPI, ReactJS, Tailwind, and XGBoost.
 
 ## 👤 About the Creator
 
-This project is developed by **[Your Name]**, an aspiring AI/ML engineer building real-world projects to master the stack.
+This project is developed by **Agnik Chakraborty**, an aspiring AI/ML engineer building real-world projects to master the stack.
 
